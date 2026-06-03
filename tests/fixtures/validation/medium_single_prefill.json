@@ -1,0 +1,9 @@
+{
+  "requests": [
+    {
+      "request_id": "single-prefill",
+      "prompt_file": "mytrue_vllm/tests/fixtures/prompts/block_boundary.txt",
+      "max_new_tokens": 4
+    }
+  ]
+}

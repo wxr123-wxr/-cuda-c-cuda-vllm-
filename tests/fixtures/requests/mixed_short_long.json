@@ -1,0 +1,14 @@
+{
+  "requests": [
+    {
+      "request_id": "short",
+      "prompt_file": "mytrue_vllm/tests/fixtures/prompts/edge.txt",
+      "max_new_tokens": 2
+    },
+    {
+      "request_id": "long",
+      "prompt_file": "mytrue_vllm/tests/fixtures/prompts/block_boundary.txt",
+      "max_new_tokens": 2
+    }
+  ]
+}

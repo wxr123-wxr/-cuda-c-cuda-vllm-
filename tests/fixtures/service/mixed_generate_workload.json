@@ -1,0 +1,32 @@
+{
+  "requests": [
+    {
+      "request_id": "sync-short-0",
+      "prompt_file": "../prompts/hello_cuda.txt",
+      "max_new_tokens": 2,
+      "stream": false,
+      "delay_ms": 0
+    },
+    {
+      "request_id": "stream-edge-0",
+      "prompt_file": "../prompts/edge.txt",
+      "max_new_tokens": 3,
+      "stream": true,
+      "delay_ms": 0
+    },
+    {
+      "request_id": "sync-boundary-0",
+      "prompt_file": "../prompts/block_boundary.txt",
+      "max_new_tokens": 2,
+      "stream": false,
+      "delay_ms": 20
+    },
+    {
+      "request_id": "stream-short-1",
+      "prompt_file": "../prompts/hello_cuda.txt",
+      "max_new_tokens": 4,
+      "stream": true,
+      "delay_ms": 40
+    }
+  ]
+}

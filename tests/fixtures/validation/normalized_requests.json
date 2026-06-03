@@ -1,0 +1,18 @@
+{
+  "requests": [
+    {
+      "request_id": "single-decode",
+      "token_ids": [
+        38718,
+        279,
+        3409,
+        6500,
+        6896,
+        2326,
+        3039,
+        624
+      ],
+      "max_new_tokens": 24
+    }
+  ]
+}

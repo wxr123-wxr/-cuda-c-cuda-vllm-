@@ -1,0 +1,47 @@
+# Build outputs
+/build/
+/out/
+/dist/
+/bin/
+/lib/
+
+# Local model snapshots
+/models/
+
+# Generated reports and profiling artifacts
+/reports/*
+!/reports/.gitkeep
+*.nsys-rep
+*.sqlite
+*.qdrep
+*.qdstrm
+
+# Temporary work directories and scratch files
+/tmp_*/
+/tmp*.json
+/tmp*.log
+/tmp*.txt
+/tmp*.md
+/tmp*.csv
+/tmp*.bin
+/tmp*.yaml
+/tmp*.yml
+*.fixed.tmp.txt
+*.fixedlines.tmp.txt
+~$*.docx
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE / editor
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db

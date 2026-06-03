@@ -1,0 +1,9 @@
+{
+  "requests": [
+    {
+      "request_id": "single-decode",
+      "prompt_file": "mytrue_vllm/tests/fixtures/prompts/edge.txt",
+      "max_new_tokens": 24
+    }
+  ]
+}

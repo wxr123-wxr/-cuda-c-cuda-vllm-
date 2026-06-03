@@ -1,0 +1,22 @@
+{
+  "requests": [
+    {
+      "request_id": "early-short",
+      "prompt_file": "mytrue_vllm/tests/fixtures/prompts/edge.txt",
+      "max_new_tokens": 1,
+      "arrival_iteration": 0
+    },
+    {
+      "request_id": "long-running",
+      "prompt_file": "mytrue_vllm/tests/fixtures/prompts/block_boundary.txt",
+      "max_new_tokens": 2,
+      "arrival_iteration": 0
+    },
+    {
+      "request_id": "late-short",
+      "prompt_file": "mytrue_vllm/tests/fixtures/prompts/hello_cuda.txt",
+      "max_new_tokens": 1,
+      "arrival_iteration": 1
+    }
+  ]
+}
